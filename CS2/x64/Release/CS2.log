@@ -1,0 +1,294 @@
+﻿  Bone.cpp
+C:\Project\CS2-External-main\Utils\ProcessManager.hpp(8,9): warning C4005: '_is_invalid': macro redefinition
+  (compiling source file 'Bone.cpp')
+      C:\Project\CS2-External-main\Utils\ProcessManager.hpp(7,9):
+      see previous definition of '_is_invalid'
+  
+C:\Project\CS2-External-main\View.hpp(17,28): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bone.cpp')
+  
+  Cheats.cpp
+C:\Project\CS2-External-main\Utils\ProcessManager.hpp(8,9): warning C4005: '_is_invalid': macro redefinition
+  (compiling source file 'Cheats.cpp')
+      C:\Project\CS2-External-main\Utils\ProcessManager.hpp(7,9):
+      see previous definition of '_is_invalid'
+  
+C:\Project\CS2-External-main\View.hpp(17,28): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Cheats.cpp')
+  
+C:\Project\CS2-External-main\AimBot.hpp(16,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Cheats.cpp')
+  
+C:\Project\CS2-External-main\AimBot.hpp(18,48): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Cheats.cpp')
+  
+C:\Project\CS2-External-main\AimBot.hpp(22,54): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Cheats.cpp')
+  
+C:\Project\CS2-External-main\Render.hpp(45,20): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Cheats.cpp')
+  
+C:\Project\CS2-External-main\Render.hpp(47,23): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Cheats.cpp')
+  
+C:\Project\CS2-External-main\Render.hpp(48,23): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Cheats.cpp')
+  
+C:\Project\CS2-External-main\Render.hpp(49,23): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Cheats.cpp')
+  
+C:\Project\CS2-External-main\Render.hpp(149,32): warning C4305: 'argument': truncation from 'double' to 'float'
+  (compiling source file 'Cheats.cpp')
+  
+C:\Project\CS2-External-main\Render.hpp(151,35): warning C4305: 'argument': truncation from 'double' to 'float'
+  (compiling source file 'Cheats.cpp')
+  
+C:\Project\CS2-External-main\Render.hpp(180,34): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Cheats.cpp')
+  
+C:\Project\CS2-External-main\Render.hpp(184,34): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Cheats.cpp')
+  
+C:\Project\CS2-External-main\Cheats.cpp(10,59): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Project\CS2-External-main\Cheats.cpp(11,62): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Project\CS2-External-main\Cheats.cpp(12,77): warning C4305: 'argument': truncation from 'double' to 'float'
+  Entity.cpp
+C:\Project\CS2-External-main\Utils\ProcessManager.hpp(8,9): warning C4005: '_is_invalid': macro redefinition
+  (compiling source file 'Entity.cpp')
+      C:\Project\CS2-External-main\Utils\ProcessManager.hpp(7,9):
+      see previous definition of '_is_invalid'
+  
+C:\Project\CS2-External-main\View.hpp(17,28): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Entity.cpp')
+  
+  Game.cpp
+C:\Project\CS2-External-main\Utils\ProcessManager.hpp(8,9): warning C4005: '_is_invalid': macro redefinition
+  (compiling source file 'Game.cpp')
+      C:\Project\CS2-External-main\Utils\ProcessManager.hpp(7,9):
+      see previous definition of '_is_invalid'
+  
+C:\Project\CS2-External-main\View.hpp(17,28): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Game.cpp')
+  
+  main.cpp
+C:\Project\CS2-External-main\Utils\ProcessManager.hpp(8,9): warning C4005: '_is_invalid': macro redefinition
+  (compiling source file 'main.cpp')
+      C:\Project\CS2-External-main\Utils\ProcessManager.hpp(7,9):
+      see previous definition of '_is_invalid'
+  
+C:\Project\CS2-External-main\View.hpp(17,28): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Project\CS2-External-main\AimBot.hpp(16,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Project\CS2-External-main\AimBot.hpp(18,48): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Project\CS2-External-main\AimBot.hpp(22,54): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'main.cpp')
+  
+  Offsets.cpp
+C:\Project\CS2-External-main\Utils\ProcessManager.hpp(8,9): warning C4005: '_is_invalid': macro redefinition
+  (compiling source file 'Offsets.cpp')
+      C:\Project\CS2-External-main\Utils\ProcessManager.hpp(7,9):
+      see previous definition of '_is_invalid'
+  
+C:\Project\CS2-External-main\Offsets.cpp(29,50): error C2039: 'EntityList': is not a member of 'Offset::Signatures'
+      C:\Project\CS2-External-main\Offsets.h(32,15):
+      see declaration of 'Offset::Signatures'
+  
+C:\Project\CS2-External-main\Offsets.cpp(29,16): error C2664: 'DWORD64 SearchOffsets(std::string,DWORD64)': cannot convert argument 1 from 'DWORD' to 'std::string'
+      C:\Project\CS2-External-main\Offsets.cpp(29,50):
+      'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string': no overloaded function could convert all the argument types
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xstring(818,5):
+          could be 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string(const _Elem *const )'
+          with
+          [
+              _Elem=char
+          ]
+              C:\Project\CS2-External-main\Offsets.cpp(29,50):
+              'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string(const _Elem *const )': cannot convert argument 1 from 'DWORD' to 'const _Elem *const '
+          with
+          [
+              _Elem=char
+          ]
+                  C:\Project\CS2-External-main\Offsets.cpp(29,50):
+                  Conversion from integral type to pointer type requires reinterpret_cast, C-style cast or parenthesized function-style cast
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xstring(1390,5):
+          or       'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string(std::initializer_list<_Elem>,const _Alloc &)'
+          with
+          [
+              _Elem=char,
+              _Alloc=std::allocator<char>
+          ]
+              C:\Project\CS2-External-main\Offsets.cpp(29,50):
+              'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string(std::initializer_list<_Elem>,const _Alloc &)': cannot convert argument 1 from 'DWORD' to 'std::initializer_list<_Elem>'
+          with
+          [
+              _Elem=char,
+              _Alloc=std::allocator<char>
+          ]
+          and
+          [
+              _Elem=char
+          ]
+                  C:\Project\CS2-External-main\Offsets.cpp(29,50):
+                  Conversion requires a second user-defined-conversion operator or constructor
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xstring(1207,5):
+          or       'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string(const _Ty &,const unsigned __int64,const unsigned __int64,const _Alloc &)'
+          with
+          [
+              _Alloc=std::allocator<char>
+          ]
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xstring(848,5):
+          or       'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string(_Iter,_Iter,const _Alloc &)'
+          with
+          [
+              _Alloc=std::allocator<char>
+          ]
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xstring(842,5):
+          or       'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string(const unsigned __int64,const _Elem,const _Alloc &)'
+          with
+          [
+              _Elem=char,
+              _Alloc=std::allocator<char>
+          ]
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xstring(825,5):
+          or       'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string(const _Elem *const ,const _Alloc &)'
+          with
+          [
+              _Elem=char,
+              _Alloc=std::allocator<char>
+          ]
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xstring(812,5):
+          or       'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string(const _Elem *const ,const unsigned __int64,const _Alloc &)'
+          with
+          [
+              _Elem=char,
+              _Alloc=std::allocator<char>
+          ]
+          C:\Project\CS2-External-main\Offsets.cpp(29,50):
+          while trying to match the argument list '(DWORD)'
+      C:\Project\CS2-External-main\Offsets.cpp(3,9):
+      see declaration of 'SearchOffsets'
+      C:\Project\CS2-External-main\Offsets.cpp(29,16):
+      while trying to match the argument list '(DWORD, DWORD64)'
+  
+C:\Project\CS2-External-main\Offsets.cpp(33,35): warning C4244: '=': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Project\CS2-External-main\Offsets.cpp(35,50): error C2039: 'LocalPlayerController': is not a member of 'Offset::Signatures'
+      C:\Project\CS2-External-main\Offsets.h(32,15):
+      see declaration of 'Offset::Signatures'
+  
+C:\Project\CS2-External-main\Offsets.cpp(35,16): error C2664: 'DWORD64 SearchOffsets(std::string,DWORD64)': cannot convert argument 1 from 'DWORD' to 'std::string'
+      C:\Project\CS2-External-main\Offsets.cpp(35,50):
+      'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string': no overloaded function could convert all the argument types
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xstring(818,5):
+          could be 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string(const _Elem *const )'
+          with
+          [
+              _Elem=char
+          ]
+              C:\Project\CS2-External-main\Offsets.cpp(35,50):
+              'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string(const _Elem *const )': cannot convert argument 1 from 'DWORD' to 'const _Elem *const '
+          with
+          [
+              _Elem=char
+          ]
+                  C:\Project\CS2-External-main\Offsets.cpp(35,50):
+                  Conversion from integral type to pointer type requires reinterpret_cast, C-style cast or parenthesized function-style cast
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xstring(1390,5):
+          or       'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string(std::initializer_list<_Elem>,const _Alloc &)'
+          with
+          [
+              _Elem=char,
+              _Alloc=std::allocator<char>
+          ]
+              C:\Project\CS2-External-main\Offsets.cpp(35,50):
+              'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string(std::initializer_list<_Elem>,const _Alloc &)': cannot convert argument 1 from 'DWORD' to 'std::initializer_list<_Elem>'
+          with
+          [
+              _Elem=char,
+              _Alloc=std::allocator<char>
+          ]
+          and
+          [
+              _Elem=char
+          ]
+                  C:\Project\CS2-External-main\Offsets.cpp(35,50):
+                  Conversion requires a second user-defined-conversion operator or constructor
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xstring(1207,5):
+          or       'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string(const _Ty &,const unsigned __int64,const unsigned __int64,const _Alloc &)'
+          with
+          [
+              _Alloc=std::allocator<char>
+          ]
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xstring(848,5):
+          or       'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string(_Iter,_Iter,const _Alloc &)'
+          with
+          [
+              _Alloc=std::allocator<char>
+          ]
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xstring(842,5):
+          or       'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string(const unsigned __int64,const _Elem,const _Alloc &)'
+          with
+          [
+              _Elem=char,
+              _Alloc=std::allocator<char>
+          ]
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xstring(825,5):
+          or       'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string(const _Elem *const ,const _Alloc &)'
+          with
+          [
+              _Elem=char,
+              _Alloc=std::allocator<char>
+          ]
+          C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xstring(812,5):
+          or       'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string(const _Elem *const ,const unsigned __int64,const _Alloc &)'
+          with
+          [
+              _Elem=char,
+              _Alloc=std::allocator<char>
+          ]
+          C:\Project\CS2-External-main\Offsets.cpp(35,50):
+          while trying to match the argument list '(DWORD)'
+      C:\Project\CS2-External-main\Offsets.cpp(3,9):
+      see declaration of 'SearchOffsets'
+      C:\Project\CS2-External-main\Offsets.cpp(35,16):
+      while trying to match the argument list '(DWORD, DWORD64)'
+  
+C:\Project\CS2-External-main\Offsets.cpp(39,46): warning C4244: '=': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Project\CS2-External-main\Offsets.cpp(41,50): error C2039: 'ViewMatrix': is not a member of 'Offset::Signatures'
+      C:\Project\CS2-External-main\Offsets.h(32,15):
+      see declaration of 'Offset::Signatures'
+  
+C:\Project\CS2-External-main\Offsets.cpp(41,50): error C2065: 'ViewMatrix': undeclared identifier
+C:\Project\CS2-External-main\Offsets.cpp(45,31): warning C4244: '=': conversion from 'DWORD64' to 'DWORD', possible loss of data
+C:\Project\CS2-External-main\Offsets.cpp(47,50): error C2039: 'ViewAngles': is not a member of 'Offset::Signatures'
+      C:\Project\CS2-External-main\Offsets.h(32,15):
+      see declaration of 'Offset::Signatures'
+  
+C:\Project\CS2-External-main\Offsets.cpp(47,50): error C2065: 'ViewAngles': undeclared identifier
+C:\Project\CS2-External-main\Offsets.cpp(53,43): warning C4244: '=': conversion from 'DWORD64' to 'DWORD', possible loss of data
+  imgui.cpp
+  imgui_demo.cpp
+  imgui_draw.cpp
+  imgui_impl_dx11.cpp
+  imgui_impl_win32.cpp
+  imgui_tables.cpp
+  imgui_widgets.cpp
+  OS-ImGui.cpp
+  OS-ImGui_Base.cpp
+  OS-ImGui_External.cpp
+  MemorySearch.cpp
+C:\Project\CS2-External-main\Utils\ProcessManager.hpp(8,9): warning C4005: '_is_invalid': macro redefinition
+  (compiling source file 'Utils/MemorySearch.cpp')
+      C:\Project\CS2-External-main\Utils\ProcessManager.hpp(7,9):
+      see previous definition of '_is_invalid'
+  
+C:\Project\CS2-External-main\Utils\MemorySearch.cpp(10,14): warning C4267: 'initializing': conversion from 'size_t' to 'WORD', possible loss of data
+C:\Project\CS2-External-main\Utils\MemorySearch.cpp(53,26): warning C4018: '<': signed/unsigned mismatch
+C:\Project\CS2-External-main\Utils\MemorySearch.cpp(57,35): warning C4018: '<': signed/unsigned mismatch
+C:\Project\CS2-External-main\Utils\MemorySearch.cpp(62,29): warning C4018: '>=': signed/unsigned mismatch
+C:\Project\CS2-External-main\Utils\MemorySearch.cpp(80,23): warning C4267: 'initializing': conversion from 'size_t' to 'WORD', possible loss of data
+C:\Project\CS2-External-main\Utils\MemorySearch.cpp(89,18): warning C4244: '=': conversion from 'SIZE_T' to 'unsigned long', possible loss of data
